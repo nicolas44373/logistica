@@ -19,8 +19,8 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
-    }
+  "@/*": ["./src/*"]  // Cambiar de "./*" a "./src/*"
+}
   },
   "include": [
     "next-env.d.ts",
